@@ -1,0 +1,7 @@
+[
+    "Please summarize the key points in complete sentences using Markdown bullet style.\n---\n{{text}}",
+    "Please summarize the key points as concisely as possible using Markdown bullet style.\n---\n{{text}}",
+    "Please explain the following in detail.\n---\n{{text}}",
+    "Translate into English.\n---\n{{text}}",
+    "Translate into Korean.\n---\n{{text}}"
+]

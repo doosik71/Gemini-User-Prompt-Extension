@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini User Prompt",
+  "description": "Gemini User Prompt",
+  "version": "0.0.1",
+  "action": {
+    "default_popup": "main.html",
+    "default_icon": {
+      "16": "images/icon.png"
+    }
+  },
+  "permissions": ["activeTab", "storage"],
+  "web_accessible_resources": [
+    {
+      "resources": ["*.css", "*.html", "*.json"],
+      "matches": ["*://*/*"]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://gemini.google.com/*"],
+      "js": ["scripts/content.js"]
+    }
+  ]
+}
